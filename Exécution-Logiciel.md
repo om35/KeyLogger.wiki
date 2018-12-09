@@ -1,8 +1,3 @@
- * Programmation **simple** et **_discrète_** d'un keylogger en **python** implémentant un **_démarrage automatique_**.
-* La trace écrite des touches saisies au clavier est stockée dans un fichier texte en local dans le dossier du keylogger. 
-* Le logiciel envoie un mail comportant ce fichier à une fréquence en secondes facilement paramétrable.
-
-
 **Pour lancer le logiciel :** 
 1. Effectuer un double-clic sur _initialization.py_
 1. Faire un double-clic sur _FirstBoot.vbs_ pour lancer le logiciel
