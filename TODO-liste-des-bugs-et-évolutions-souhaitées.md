@@ -1,0 +1,2 @@
+* Ajouter les captures d’écran à l’enregistrement des frappes de touches du clavier et pouvoir les envoyer par mail.
+* Utiliser le keylogger dans des serveurs distants. Notre logiciel fonctionne uniquement en local sur l’ordinateur où est installé le logiciel. Il pourrait être intéressant de réfléchir à la conception d’un logiciel qui effectuerait la même tâche, mais sur un ordinateur qui n’est pas le nôtre.
