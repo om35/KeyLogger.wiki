@@ -1,8 +1,8 @@
 Dans l’ensemble du projet, nous utilisons :
-1. *   3 fichiers python : “**_initialisation.py_**”, “**_logger.py_**” et “**_send_email.py_**”
-1. *    2 fichiers VBScript : “**_FirstBoot.vbs_**” et “**_StopALL.vbs_**”
-1. *  4 fichiers batch : “**_FirstBoot.bat_**”, “**_StopALL.bat_**”, “**_log.bat_**” et “**_mail.bat_**”
-1. *   1 fichier “**_key_log.txt_**”
+1.    3 fichiers python : “**_initialisation.py_**”, “**_logger.py_**” et “**_send_email.py_**”
+1.     2 fichiers VBScript : “**_FirstBoot.vbs_**” et “**_StopALL.vbs_**”
+1.   4 fichiers batch : “**_FirstBoot.bat_**”, “**_StopALL.bat_**”, “**_log.bat_**” et “**_mail.bat_**”
+1.    1 fichier “**_key_log.txt_**”
 Et ces fichiers suivent une structure de cette forme :
 * “**initialisation.py**” -> ce programme crée deux fichiers .vbs (“_FirstBoot.vbs_” et “_StopALL.vbs_”) dans le `dossier principal` et deux fichiers .bat (“_FirstBoot.bat_” et “_StopALL.bat_”) dans le dossier `system`: Le premier: “_FirstBoot.vbs_” permet de **lancer** le fichier “_FirstBoot.bat_” situé dans `system`. Ce dernier permet de lancer deux autres fichiers batch relatifs à nos deux programmes python qui sont “_log.bat_” et “_**mail.bat**_” qui vont, en effet, lancer à leur tour les deux programmes “_logger.py_” et “_send_email.py_”. Ces quatre fichiers se situent tous dans `system`. Même principe pour “_StopALL.vbs_” qui exécute “_**StopALL.bat**_” du dossier `system`. Ce dernier (_StopALL.vbs_) arrête l’exécution des deux programmes pythons, supprime le démarrage automatique du logiciel, supprime la trace écrite des touches entrées au clavier.
 * L’ensemble de ce mécanisme mélangeant fichiers batch et fichiers VBScript permet de **masquer** l’exécution du programme. Rien ne s’affiche à l’écran, mis à part lors de l’initialisation par l’intermédiaire de “_**initialisation.py**_” qui se fait qu’une seule fois lors de la première utilisation du logiciel.
