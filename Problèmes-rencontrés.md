@@ -2,4 +2,6 @@
 
 * On a donc ensuite pensé à utiliser des fichiers _batch_ disponibles sur Windows, mais cela n’était pas suffisant pour cacher complètement le terminal. Ce dernier s’affichait puis se fermait une seconde plus tard. 
 
+**Solution !**
+
 * La solution que nous avons alors retenu est celle de l’utilisation de fichiers **VBScript** qui exécutent nos fichiers _batch_ sans que l’utilisateur de l’ordinateur ne puisse se douter de l’exécution d’un programme malveillant.  
