@@ -1,5 +1,3 @@
-**Rappel:**
-
 _**Objectif du projet :**_
 * Programmation **simple** et **_discrète_** d'un keylogger en **python** implémentant un **_démarrage automatique_**.
 * La trace écrite des touches saisies au clavier est stockée dans un fichier texte en local dans le dossier du keylogger. 
