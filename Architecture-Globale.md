@@ -1,3 +1,10 @@
+**Rappel:**
+_**Objectif :**_
+* Programmation **simple** et **_discrète_** d'un keylogger en **python** implémentant un **_démarrage automatique_**.
+* La trace écrite des touches saisies au clavier est stockée dans un fichier texte en local dans le dossier du keylogger. 
+* Le logiciel envoie un mail comportant ce fichier à une fréquence en secondes facilement paramétrable.
+
+
 Dans l’ensemble du projet, nous utilisons :
 1.    3 fichiers python : “**_initialisation.py_**”, “**_logger.py_**” et “**_send_email.py_**”
 1.    2 fichiers VBScript : “**_FirstBoot.vbs_**” et “**_StopALL.vbs_**”
