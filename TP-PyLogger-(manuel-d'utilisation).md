@@ -49,5 +49,10 @@ Après  le  redémarrage  de  l’ordinateur ,  le  PyLogger  se  lance  automat
 Pour **arrêter** le Pylogger ainsi que les différentes extensions , Il suffit juste de faire un double clic sur **_StopALL.vbs_**
 
 ##
+
+* **Remarque**
+Dans le cas où vous avez pas de connexion internet , le logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier key_log.txt et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.
+
+##
 _**Ce projet appartient à l'université d'Aix-Marseille.**_
 ## <img src="https://user-images.githubusercontent.com/45729715/49704169-f03c6900-fc0f-11e8-84b2-559d4b909746.png" width="180" height="80" />
