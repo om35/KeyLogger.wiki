@@ -8,7 +8,7 @@
 **_Remarque :_** 
 1. Pour que l'extension d'envoi des données par mail fonctionne , il faut avoir une connexion internet ! 
 
-1. **Dans le cas où vous avez pas de connexion internet , le logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier -key_log.txt_ et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.**
+1. **Dans le cas où vous avez pas de connexion internet , le logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier _key_log.txt_ et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.**
 
 1.  Après l'exécution du PyLogger via un double-clic sur _FirstBoot.vbs_ (pour la première exécution) ou bien après le redémarrage de windows,il faut attendre une durée de temps (au départ on a mis 2 minutes) pour recevoir le premier email contenant le fichier _key_log.txt_ .
 
