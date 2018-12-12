@@ -2,7 +2,7 @@
 
 #### Ce TP est disponible sous format pdf dans le dossier principal .
 ##
-**Objectif** : L'objectif  de  ce  Projet  est  de  faire  un  keylogger  en  python  et  d'étudier  diverses  extensions:démarrage automatique, envoi des données récoltées par email (**_s'il y a une connexion internet_**) et discrétion
+**Objectif** : L'objectif  de  ce  Projet  est  de  faire  un  keylogger  en  python  et  d'étudier  diverses  extensions :démarrage automatique, envoi des données récoltées par email (**_s'il y a une connexion internet_**) et discrétion
 
 
 **1.  Installation Python avec les bibliothèques nécessaires**
