@@ -8,7 +8,7 @@
 **_Remarque :_** 
 1. Pour que l'envoi des données par mail fonctionne , il faut avoir une connexion internet ! 
 
-*Si vous avez pas d'internet, le logiciel s'exécute normalement en background et automatiquement sans l'envoi des mails.
+* Si vous avez pas d'internet, le logiciel s'exécute normalement en background et automatiquement sans l'envoi des mails.
 
 1.  Après l'exécution du PyLogger via un double-clic sur _FirstBoot.vbs_ (pour la première exécution) ou bien après le redémarrage de windows,il faut attendre une durée de temps (au départ on a mis 2 minutes) pour recevoir le premier email contenant le fichier _key_log.txt_ .
 
