@@ -34,7 +34,9 @@ Cette ́étape est nécessaire pour garantir qu’il y aura pas d’erreur dans 
 
 1. **StopALL.vbs** permet  d’arrêter  le  programme  :  arrêter  la  récolte  des  données ,  le  démarrage  automatique  et l’envoi des données. _StopALL.vbs_ permet aussi de supprimer le fichier _key-log.txt_ qui est dans le dossier `system`.
 
-*  **Remarque:** Vous inquiétez pas ! ce fichier (_key-log.txt_) sera crée automatiquement lors d’exécution du Pylogger (Lorsque vous cliquez sur _FirstBoot.vbs_ ou lors du démarrage du windows).
+*  **Remarque :** Vous inquiétez pas ! ce fichier (_key-log.txt_) sera crée automatiquement lors d’exécution du Pylogger (Lorsque vous cliquez sur _FirstBoot.vbs_ ou lors du démarrage du windows).
+
+
 ##
 **2. Exécution du PyLogger**
 
@@ -42,7 +44,9 @@ Lorsque vous lancez le Pylogger via un double clic sur **_FirstBoot.vbs_**, vous
 
 Après  le  redémarrage  de  l’ordinateur ,  le  PyLogger  se  lance  automatiquement  (ceci  peut  prendre  plusieurs minutes selon la rapidité du machine utilisé) en background : le programme commence a récolter les données saisies au clavier et il va les mettre dans le fichier _key-log.txt_ qui est dans le dossier `system` (vous pouvez toujours voir manuellement les données récoltés dans le fichier _key-log.txt_), sinon à chaque durée de temps (au départ on a mis 2 minutes) , le programme va envoyer le fichier _key-log.txt_ automatiquement à une adresse mail donnée en entrée.
 
-* **Remarque**: Après l’exécution du Pylogger via un double clic sur _FirstBoot.vbs_, il faut attendre une durée de temps(au départ on a mis 2 minutes) pour recevoir le premier email qui contient le fichier `key-log.txt`
+* **Remarque 1**: Après l’exécution du Pylogger via un double clic sur _FirstBoot.vbs_, il faut attendre une durée de temps(au départ on a mis 2 minutes) pour recevoir le premier email qui contient le fichier `key-log.txt`
+
+* **Remarque 2**: Dans le cas où vous avez pas de connexion internet 🤕 ,vous inquiétez pas ! , notre logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier key_log.txt et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.
 ##
 **3. Arrêter le Pylogger** 
 
@@ -50,8 +54,6 @@ Pour **arrêter** le Pylogger ainsi que les différentes extensions , Il suffit 
 
 ##
 
-* **Remarque**
-Dans le cas où vous avez pas de connexion internet , le logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier key_log.txt et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.
 
 ##
 _**Ce projet appartient à l'université d'Aix-Marseille.**_
