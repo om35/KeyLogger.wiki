@@ -46,13 +46,13 @@ Après  le  redémarrage  de  l’ordinateur ,  le  PyLogger  se  lance  automat
 
 * **Remarque 1**: Après l’exécution du Pylogger via un double clic sur _FirstBoot.vbs_, il faut attendre une durée de temps(au départ on a mis 2 minutes) pour recevoir le premier email qui contient le fichier `key-log.txt`
 
-* **Remarque 2**: Dans le cas où vous avez pas de connexion internet 🤕 ,vous inquiétez pas ! , notre logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier key_log.txt et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.
+* **Remarque 2**: Dans le cas où vous avez pas de connexion internet 🤕 
+
+Vous inquiétez pas !, notre logiciel fonctionne normalement en background et automatique au démarrage de windows sauf que : les données récoltées seront stockées dans le fichier key_log.txt et dés le rétablissement de la connexion internet , le fichier sera envoyé par mail automatiquement.
 ##
 **3. Arrêter le Pylogger** 
 
 Pour **arrêter** le Pylogger ainsi que les différentes extensions , Il suffit juste de faire un double clic sur **_StopALL.vbs_**
-
-##
 
 
 ##
