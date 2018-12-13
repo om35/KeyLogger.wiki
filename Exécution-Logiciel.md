@@ -1,6 +1,6 @@
 **Pour lancer le logiciel :** 
 1. Effectuer un double-clic sur _initialization.py_
-1. Faire un double-clic sur _FirstBoot.vbs_ pour lancer le logiciel
+1. Faire un double-clic sur _FirstBoot.vbs_ pour lancer le logiciel ainsi que les différentes extensions.
 
 **Pour Arrêter le logiciel :** 
 * Faire un double-clic sur _StopALL.vbs_ qui permet d'arrêter l’exécution des deux programmes pythons, supprime le démarrage automatique du logiciel, supprime la trace écrite des touches entrées au clavier.
